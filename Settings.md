@@ -22,3 +22,4 @@ These Settings are available in the mod settings menu and in the counters+ setti
 | Show PP gain |  false | Show how much PP you would gain on your profile at the current PP value
 | Highlight if target % is reached | true | Highlight the leaderboards if you surpassed the % you selected in the main menu PPPredictor
 | Hide when unranked | true | Hide the PP-Counter for the leaderboards when the song is not ranked on it
+| Use leaderboard icons | true | Show icons of the leaderboard instead of the name
