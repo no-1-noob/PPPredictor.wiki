@@ -9,6 +9,10 @@
 | Option | Default | Meaning
 |----------|:-------------:|-------------|
 |Show window handle|false|Enable a handle on the main menu PPPredictor so it can be repositioned
+|Enable version checker|true|Do you want the mod to check if a new version is available?
+
+## Leaderboards
+Leaderboards can be disabled. They are enabled by default
 
 ## Counters+
 These Settings are available in the mod settings menu and in the counters+ settings menu
