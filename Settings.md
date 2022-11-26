@@ -15,6 +15,6 @@ These Settings are available in the mod settings menu and in the counters+ setti
 | Option | Default | Meaning        |
 |----------|:-------------:|-------------|
 | Scoring type | Global | Global: compares your current score with the max score of the whole song. <br /> Local: compares your current score with the max score at the current time in the song.
-| Show PP gain |  true | Show how much PP you would gain on your profile at the current PP value
+| Show PP gain |  false | Show how much PP you would gain on your profile at the current PP value
 | Highlight if target % is reached | true | Highlight the leaderboards if you surpassed the % you selected in the main menu PPPredictor
 | Hide when unranked | true | Hide the PP-Counter for the leaderboards when the song is not ranked on it
