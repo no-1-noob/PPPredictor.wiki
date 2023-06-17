@@ -11,11 +11,10 @@ A list/explanation of all options is available [here](https://github.com/no-1-no
   -----
 
 ### Supports
+(The mod for the leaderboard has to be installed for PPPredictor to show it in its selection)
 - ScoreSaber
 - BeatLeader
 - HitBloq
-
-   (The mod for the leaderboard has to be installed for PPPredictor to show it in its selection)
 
 ### Counters+
 Optional Counters+ implementation
