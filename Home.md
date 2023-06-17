@@ -15,6 +15,8 @@ A list/explanation of all options is available [here](https://github.com/no-1-no
 - BeatLeader
 - HitBloq
 
+   (The mod for the leaderboard has to be installed for PPPredictor to show it in its selection)
+
 ### Counters+
 Optional Counters+ implementation
 Custom MapPool icons for HitBloq MapPools
